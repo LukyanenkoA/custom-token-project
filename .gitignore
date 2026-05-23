@@ -1,0 +1,48 @@
+# Node modules
+node_modules/
+**/node_modules/
+
+# Hardhat artifacts
+backend/artifacts/
+backend/cache/
+backend/coverage/
+backend/coverage.json
+backend/.openzeppelin/
+
+# Environment variables
+.env
+backend/.env
+frontend/.env
+
+# Build outputs
+frontend/build/
+frontend/.next/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Test results
+**/coverage/
+
+# Hardhat files
+**/artifacts/
+**/cache/
+**/typechain-types/
+**/typechain/
+
+# Temporary files
+*.tmp
+*.temp
